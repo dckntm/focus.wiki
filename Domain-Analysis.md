@@ -129,3 +129,7 @@ Each `Question Template` or `Cell Template` has `Input Type`:
 `Report` structure replicates `Report Template`, but has some additional data about `User` input
 
 If `Report` was *expired* than only `HOA` can edit that
+
+## Conceptual Model
+
+![](/img/conceptual-model.png)
