@@ -132,7 +132,7 @@ If `Report` was *expired* than only `HOA` can edit that
 
 ## Conceptual Model
 
-![](/img/conceptual-model.png)
+![](img/conceptual-model.png)
 
 ## Use Cases
 
