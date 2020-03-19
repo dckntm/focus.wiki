@@ -133,3 +133,36 @@ If `Report` was *expired* than only `HOA` can edit that
 ## Conceptual Model
 
 ![](/img/conceptual-model.png)
+
+## Use Cases
+
+This is the core use case that invokes all the other use cases
+
+### Report Template Use Case
+
+* **In order to** get some information from `Child Organizations` 
+* **As a** `HOA`
+* **I want** have an instrument that allows me to create custom distributable data structures - `Report Template`
+* **I want** it to provide support for tables & questionnaire form templates
+* **I want** it to have validation & binding schemes for data
+* **I want** input fields to be strongly typed
+
+### Report Schedule Use Case
+
+* **In order to** create instances of `Report Template`s automatically 
+* **As a** `HOA`
+* **I want** have a mechanism of scheduling `Report` creation via `Report Schedule`s
+* **I want** this mechanism to create single time & regular emissions
+* **I want** `Organization` assignment mechanism
+* **I want** `COM` access preferences for `Report Schedule`
+* **I want** to be able to delegate role definition to `COA`
+* **I want** define complex deadlines
+* **I want** limit `Report` emission period
+
+### Report Proceeding Use Case
+
+* **In order to** pass the data about my `Child Organization`
+* **As a** `COM`
+* **I want** to have an interface for passing data into form 
+* **I want** to be able to save data before submitting it
+* **I want** to accept or reject `Report`s
