@@ -19,3 +19,18 @@
 
 * [How to squash commits in git after they have been pushed?](https://stackoverflow.com/questions/5667884/how-to-squash-commits-in-git-after-they-have-been-pushed)
 * [How do I squash two non-consecutive commits?](https://stackoverflow.com/questions/3921708/how-do-i-squash-two-non-consecutive-commits)
+
+#### How to change location for images & containers of Docker?
+
+Navigate to default location of Docker to configuration folder. On Windows it is
+
+```
+C:\ProgramData\Docker\config
+```
+
+open `daemon.json`. Add to this file 
+
+```
+  "data-root": "D:\\sdk\\docker"
+```
+
