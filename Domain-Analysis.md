@@ -13,7 +13,7 @@ We need to **analyze statistics of different `Child Organisations`**. By "analyz
 
 * Data visualization
 * Statistics calculations (approximate, max/min, etc.)
-* Build prohibitions based on covered data
+* Build predictions based on covered data
 
 There we face another problem
 
